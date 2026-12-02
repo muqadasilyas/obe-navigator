@@ -2,6 +2,9 @@
 HELP.md
 .env
 
+# Spring Boot configuration
+src/main/resources/application.properties
+
 # Maven
 target/
 .mvn/wrapper/maven-wrapper.jar
